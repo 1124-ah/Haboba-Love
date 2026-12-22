@@ -10,9 +10,9 @@
 </style></head>
 <body><div class="wrap">
 <nav><div class="brand">little love ♡</div><div class="small">A PRIVATE SURPRISE · MADE WITH LOVE</div></nav>
-<section class="hero"><div class="tag">A LITTLE UNIVERSE, JUST FOR YOU</div><div class="bear-stage"><span class="spark s1">✦</span><span class="spark s2">♡</span><div class="bear" aria-label="دبدوب كبير">🧸</div><span class="spark s3">✧</span></div><h1>يا حبوبة، <span>إنتِ الحكاية الحلوة</span></h1><p class="intro">عملتلك عالم صغير مخصوص ليكي… فيه دبدوب بيحكيلك كلام من القلب، وشوية شعر، وأغاني بتحلي أي لحظة. ❤️</p><button class="btn" id="surprise">ابدئي المفاجأة ♥</button></section>
-<section class="panel" id="bearTalk"><h2>💌 الدبدوب الكبير عايز يقولك</h2><div class="message" id="message" aria-live="polite">يا حبوبة، أنا دبدوبك الشخصي… ومهمتي أفكرك كل يوم إنك تستاهلي كل الحاجات الحلوة في الدنيا. 🧸</div><div class="voice-row"><button class="btn" id="next">رسالة جديدة 💗</button><button class="btn secondary" id="speak">🔊 اسمعي الدبدوب</button><button class="btn secondary" id="stop">إيقاف الصوت</button></div><p class="hint">الدبدوب يقرأ الرسائل بصوت عربي متاح على جهازك. أول ضغطة بتسمح للمتصفح بتشغيل الصوت.</p></section>
-<section class="panel"><h2>📖 شوية كلام من القلب</h2><p class="muted">قصايد رومانسية أصلية اتكتبت مخصوص للموقع، ومعاها زر يخلي الدبدوب يقراهالك.</p>
+<section class="hero"><div class="tag">A LITTLE UNIVERSE, JUST FOR YOU</div><div class="bear-stage"><span class="spark s1">✦</span><span class="spark s2">♡</span><div class="bear" id="bearFace" aria-label="دبدوب كبير">🧸</div><span class="spark s3">✧</span></div><h1>يا حبوبة، <span>إنتِ الحكاية الحلوة</span></h1><p class="intro">عملتلك عالم صغير مخصوص ليكي… فيه دبدوب بيحكيلك كلام من القلب، وشوية شعر، وأغاني بتحلي أي لحظة. ❤️</p><button class="btn" id="surprise">ابدئي المفاجأة ♥</button></section>
+<section class="panel" id="bearTalk"><h2>💌 الدبدوب الكبير عايز يقولك</h2><div class="message" id="message" aria-live="polite">يا حبوبة، أنا دبدوبك الشخصي… ومهمتي أفكرك كل يوم إنك تستاهلي كل الحاجات الحلوة في الدنيا. 🧸</div><div class="voice-row"><label class="muted" for="voiceMode">نبرة الحكاية</label><select id="voiceMode" style="background:#241b2c;color:#fff;border:1px solid #ffffff30;border-radius:12px;padding:9px;font:inherit"><option value="story">راجل هادي — حكايات</option><option value="soft">حنين وهادي</option></select></div><div class="voice-row"><button class="btn" id="next">رسالة جديدة 💗</button><button class="btn secondary" id="speak">🔊 اسمعي الدبدوب</button><button class="btn secondary" id="stop">إيقاف الصوت</button></div><p class="hint">الدبدوب يقرأ الرسائل بصوت عربي متاح على جهازك. أول ضغطة بتسمح للمتصفح بتشغيل الصوت.</p></section>
+<section class="panel"><h2>📖 شوية كلام من القلب</h2><p class="muted">رسائل وقصائد أصلية جديدة مخصوص لحبوبة، بروح رومانسية دافئة. لا ننسخ نص كتاب كامل محمي بحقوق النشر.</p>
 <div class="poem"><strong>قصيدة: يا أجمل صدفة</strong><br>يا أجمل صدفة قابلت أيامي<br>يا ضحكة بترد الروح لكلامي<br>لو كان للفرحة عنوان ومكان<br>هتكون عيونك… وهكون أنا جنبك بأماني.</div>
 <div class="poem"><strong>قصيدة: لما بتضحكي</strong><br>لما بتضحكي، الدنيا بتهدى<br>والقلب ينسى تعب السنين<br>كأن الورد اتعلم منك<br>إزاي يكون جميل وحنين.</div>
 <div class="poem"><strong>قصيدة: رسالة صغيرة</strong><br>مش لازم أقول كلام كتير<br>يكفي أقول إنك نور المكان<br>وإن وجودك وسط يومي<br>بيخلّي العادي أحلى كمان.</div>
@@ -27,6 +27,11 @@
 <script>
 const tracks=[["وماله","عمرو دياب"],["جيتلك","عمرو دياب"],["12 بليل","عمرو دياب"],["الله على حبك","عمرو دياب"],["محسود","عمرو دياب"],["الضحكة دي","عمرو دياب"],["جنوني عينيك","توليت"],["أنت حبيبي","توليت"],["جريئة","توليت"],["نسيني الدنيا","راغب علامة"],["هي أجمل","مصطفى قمر"],["هنقول إحنا لسه حبايب","مصطفى قمر"],["أنتِ لسه بتسألي","هاني شاكر"],["لأنك معايا","سامو زين"],["عدى الكلام","سعد لمجرد"],["من أول دقيقة","إليسا & سعد لمجرد"],["تملي معاك","عمرو دياب"],["قصاد عيني","عمرو دياب"],["السود عيونه","مصطفى قمر"],["قلبي عشقها","راغب علامة"]];
 const messages=[
+"يا حبوبة، في ناس بتيجي في حياتنا فتخلّي التفاصيل الصغيرة ليها معنى… ضحكة، رسالة، وصوت بيطمن القلب. أتمنى أكون ليكي سبب من أسباب البهجة دي.",
+"أنا مش بوعدك إن كل يوم هيكون سهل، بس أتمنى تلاقي دايمًا حد يسمعك من غير استعجال، ويطبطب على قلبك وقت ما تحتاجي.",
+"يا حبوبة، لو للحظة الحلوة شكل، فأنا متخيلها قعدة هادية، وضحكتك، وأغنية بتحبيها شغالة في الخلفية.",
+"خلي بالك من قلبك، واديه فرصة يفرح. إنتِ تستاهلي حب واضح، واهتمام صادق، وأيام فيها سلام.",
+"فيه كلام كتير ممكن يتقال، بس أهمه إن وجودك فارق، وإن تفاصيلك الصغيرة تستحق تتشاف وتتقدّر.",
 "يا حبوبة، أنا دبدوبك الشخصي… ومهمتي أفكرك كل يوم إنك تستاهلي كل الحاجات الحلوة في الدنيا. 🧸",
 "لو يومك كان طويل، افتكري إن فيه دبدوب صغير مستعد يسمعك ويقولك: بكرة أحلى، وإنتِ قدّها.",
 "ضحكتك مش مجرد ضحكة… دي زرار بيخلّي الدنيا كلها تنوّر.",
@@ -45,9 +50,9 @@ const messages=[
 ];
 let messageIndex=0;
 const messageEl=document.getElementById('message');
-function speakText(text){if(!('speechSynthesis' in window)){alert('خاصية القراءة الصوتية مش مدعومة في المتصفح ده. جربي Chrome.');return}window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='ar-EG';u.rate=.88;u.pitch=1.08;const voices=window.speechSynthesis.getVoices();const ar=voices.find(v=>v.lang&&v.lang.toLowerCase().startsWith('ar-eg'))||voices.find(v=>v.lang&&v.lang.toLowerCase().startsWith('ar'));if(ar)u.voice=ar;window.speechSynthesis.speak(u)}
-document.getElementById('next').onclick=()=>{messageIndex=(messageIndex+1)%messages.length;messageEl.textContent=messages[messageIndex];speakText(messages[messageIndex])};
-document.getElementById('speak').onclick=()=>speakText(messageEl.textContent);
+function speakText(text){if(!('speechSynthesis' in window)){alert('خاصية القراءة الصوتية مش مدعومة في المتصفح ده. جربي Chrome.');return}window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='ar-EG';const mode=document.getElementById('voiceMode')?.value||'story';u.rate=mode==='story'?.80:.88;u.pitch=mode==='story'?.76:.92;const voices=window.speechSynthesis.getVoices();const ar=voices.filter(v=>v.lang&&v.lang.toLowerCase().startsWith('ar'));const preferred=ar.find(v=>/male|man|maged|tarik/i.test(v.name))||ar.find(v=>v.lang.toLowerCase().startsWith('ar-eg'))||ar[0];if(preferred)u.voice=preferred;window.speechSynthesis.speak(u)}
+document.getElementById('next').onclick=()=>{messageIndex=(messageIndex+1)%messages.length;messageEl.textContent=messages[messageIndex];document.getElementById('bearFace').textContent=['🧸','🥰🧸','😊🧸','😍🧸','😘🧸','🥹🧸'][messageIndex%6];speakText(messages[messageIndex])};
+document.getElementById('speak').onclick=()=>{document.getElementById('bearFace').textContent='🧸💬';speakText(messageEl.textContent)};
 document.getElementById('stop').onclick=()=>{if('speechSynthesis'in window)window.speechSynthesis.cancel()};
 document.querySelector('[data-read-poems]').onclick=()=>speakText('يا أجمل صدفة قابلت أيامي، يا ضحكة بترد الروح لكلامي. لما بتضحكي الدنيا بتهدى، والقلب ينسى تعب السنين. مش لازم أقول كلام كتير، يكفي أقول إنك نور المكان، وإن وجودك وسط يومي بيخلّي العادي أحلى كمان.');
 document.getElementById('surprise').onclick=()=>document.getElementById('bearTalk').scrollIntoView({behavior:'smooth'});
